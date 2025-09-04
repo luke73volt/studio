@@ -3,7 +3,7 @@
 import * as React from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Home, Calendar, GanttChartSquare } from "lucide-react";
+import { Home, Calendar, GanttChartSquare, MessageSquare } from "lucide-react";
 import {
   SidebarProvider,
   Sidebar,
@@ -29,6 +29,11 @@ const menuItems = [
     href: "/calendar",
     label: "Calendar",
     icon: Calendar,
+  },
+  {
+    href: "/ollama",
+    label: "Ollama Chat",
+    icon: MessageSquare,
   },
 ];
 
